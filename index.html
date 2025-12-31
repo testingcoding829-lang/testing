@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Kursus IT Masa Depan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #084298;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0d6efd;
+        }
+
+        .kursus {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #084298;
+        }
+
+        footer {
+            background-color: #0d6efd;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        button {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #084298;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kursus IT Masa Depan</h1>
+    <p>Belajar Teknologi Maklumat dari Asas hingga Mahir</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#kursus">Kursus</a>
+    <a href="#hubungi">Hubungi</a>
+</nav>
+
+<section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        Kursus IT Masa Depan menyediakan latihan teknologi maklumat seperti
+        pengaturcaraan, pembangunan web, dan keselamatan siber.
+        Kursus kami sesuai untuk pelajar dan pemula.
+    </p>
+</section>
+
+<section id="kursus">
+    <h2>Senarai Kursus IT</h2>
+
+    <div class="kursus">
+        <div class="card">
+            <h3>Asas HTML & CSS</h3>
+            <p>Belajar membina website menggunakan HTML dan CSS dari asas.</p>
+            <button>Daftar</button>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript Asas</h3>
+            <p>Fahami logik dan interaksi website menggunakan JavaScript.</p>
+            <button>Daftar</button>
+        </div>
+
+        <div class="card">
+            <h3>Python untuk Pemula</h3>
+            <p>Belajar bahasa Python untuk automasi dan analisis data.</p>
+            <button>Daftar</button>
+        </div>
+
+        <div class="card">
+            <h3>Keselamatan Siber</h3>
+            <p>Pengenalan kepada keselamatan sistem dan data.</p>
+            <button>Daftar</button>
+        </div>
+    </div>
+</section>
+
+<section id="hubungi">
+    <h2>Hubungi Kami</h2>
+    <p>Email: info@kursusit.com</p>
+    <p>Telefon: 012-3456789</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Kursus IT Masa Depan. Hak Cipta Terpelihara.</p>
+</footer>
+
+</body>
+</html>
